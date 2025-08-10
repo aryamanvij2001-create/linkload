@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoadLink - Connect to Profitable Truck Loads</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; color: #333; }
+        header { background-color: #ff8c00; color: white; text-align: center; padding: 100px 20px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        h1 { font-size: 3em; margin-bottom: 20px; }
+        p { font-size: 1.2em; }
+        .cta { background-color: #007bff; color: white; padding: 15px 30px; font-size: 1.2em; text-decoration: none; border-radius: 5px; margin: 10px; display: inline-block; }
+        .features { display: flex; flex-wrap: wrap; justify-content: space-around; }
+        .feature { width: 30%; background: white; padding: 20px; margin: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); border-radius: 8px; }
+        footer { text-align: center; padding: 20px; background: #333; color: white; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Welcome to LoadLink</h1>
+            <p>Your friendly partner in connecting fleet owners with businesses needing reliable transporters. Keep your trucks rolling and earning!</p>
+            <a href="#signup" class="cta">Start Finding Loads</a>
+            <a href="#features" class="cta">Explore Features</a>
+        </div>
+    </header>
+    <section id="features" class="container">
+        <h2>Why Choose LoadLink?</h2>
+        <p>We're here to make sure your fleet never sits idle. With our easy-to-use app, finding loads is a breeze.</p>
+        <div class="features">
+            <div class="feature">
+                <h3>Easy Load Search</h3>
+                <p>Search for loads that match your trucks and routes in seconds.</p>
+            </div>
+            <div class="feature">
+                <h3>Real-Time Alerts</h3>
+                <p>Get notified instantly when new loads become available in your area.</p>
+            </div>
+            <div class="feature">
+                <h3>Secure Payments</h3>
+                <p>Hassle-free payments with our transparent 8-15% service fee.</p>
+            </div>
+            <div class="feature">
+                <h3>Load Tracking</h3>
+                <p>Track your loads in real-time for peace of mind.</p>
+            </div>
+            <div class="feature">
+                <h3>Fleet Management</h3>
+                <p>Manage your entire fleet from one simple dashboard.</p>
+            </div>
+            <div class="feature">
+                <h3>Business Connections</h3>
+                <p>Connect directly with businesses looking for transporters like you.</p>
+            </div>
+        </div>
+    </section>
+    <section id="signup" class="container" style="text-align: center;">
+        <h2>Ready to Get Started?</h2>
+        <p>Sign up today and start earning more with your fleet.</p>
+        <a href="#" class="cta">Sign Up Free</a>
+    </section>
+    <footer>
+        <p>&copy; 2025 LoadLink. All rights reserved.</p>
+    </footer>
+</body>
+</html>
